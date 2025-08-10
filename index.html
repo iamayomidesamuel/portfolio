@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayomide Samuel - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: 'Arial', sans-serif;
+        }
+        .primary-color {
+            color: #60a5fa;
+        }
+        .secondary-color {
+            color: #000000;
+        }
+        .bg-primary {
+            background-color: #60a5fa;
+        }
+        .nav-link:hover {
+            color: #60a5fa;
+        }
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .contact-form input, .contact-form textarea {
+            border: 1px solid #60a5fa;
+            padding: 0.5rem;
+            width: 100%;
+            margin-bottom: 1rem;
+            border-radius: 0.25rem;
+        }
+        .contact-form button {
+            background-color: #60a5fa;
+            color: #ffffff;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 0.25rem;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold primary-color">Ayomide Samuel</div>
+            <div class="space-x-4">
+                <a href="#home" class="nav-link secondary-color">Home</a>
+                <a href="#about" class="nav-link secondary-color">About</a>
+                <a href="#education" class="nav-link secondary-color">Education</a>
+                <a href="#skills" class="nav-link secondary-color">Skills</a>
+                <a href="#projects" class="nav-link secondary-color">Projects</a>
+                <a href="#services" class="nav-link secondary-color">Services</a>
+                <a href="#web3" class="nav-link secondary-color">Web3</a>
+                <a href="#contact" class="nav-link secondary-color">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="flex flex-col items-center text-center">
+        <i class="fas fa-user-circle text-6xl primary-color mb-4"></i>
+        <h1 class="text-4xl font-bold secondary-color">Welcome to My Portfolio</h1>
+        <p class="text-lg mt-2">Chemical Engineering Student & Web Development Expert</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="flex flex-col items-center text-center bg-gray-100">
+        <i class="fas fa-info-circle text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">About Me</h2>
+        <p class="text-lg mt-2 max-w-2xl">
+            I'm Ayomide Samuel, a passionate Chemical Engineering student at Covenant University with a strong expertise in web development, social media management, and Google Business listings. I'm also deeply enthusiastic about Web3 technologies, exploring the future of decentralized applications.
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="flex flex-col items-center text-center">
+        <i class="fas fa-graduation-cap text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Education</h2>
+        <p class="text-lg mt-2">B.Eng in Chemical Engineering</p>
+        <p class="text-lg">Covenant University, Ota, Nigeria</p>
+        <p class="text-lg">Ongoing</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="flex flex-col items-center text-center bg-gray-100">
+        <i class="fas fa-tools text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 max-w-2xl">
+            <div><i class="fas fa-code text-2xl primary-color"></i> Web Development (HTML, CSS, JavaScript, React)</div>
+            <div><i class="fas fa-share-alt text-2xl primary-color"></i> Social Media Management</div>
+            <div><i class="fas fa-map-marker-alt text-2xl primary-color"></i> Google Business Listings</div>
+            <div><i class="fas fa-network-wired text-2xl primary-color"></i> Web3 Technologies</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="flex flex-col items-center text-center">
+        <i class="fas fa-project-diagram text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 max-w-2xl">
+            <div class="p-4 border rounded">
+                <h3 class="text-xl font-semibold secondary-color">Portfolio Website</h3>
+                <p>A responsive personal portfolio built with HTML, CSS, and TailwindCSS.</p>
+            </div>
+            <div class="p-4 border rounded">
+                <h3 class="text-xl font-semibold secondary-color">Social Media Campaign</h3>
+                <p>Managed a successful social media strategy for a local business, increasing engagement by 40%.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="flex flex-col items-center text-center bg-gray-100">
+        <i class="fas fa-cogs text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 max-w-2xl">
+            <div><i class="fas fa-laptop-code text-2xl primary-color"></i> Custom Web Development</div>
+            <div><i class="fas fa-ad text-2xl primary-color"></i> Social Media Strategy & Management</div>
+            <div><i class="fas fa-store text-2xl primary-color"></i> Google Business Profile Optimization</div>
+            <div><i class="fas fa-link text-2xl primary-color"></i> Web3 Consulting</div>
+        </div>
+    </section>
+
+    <!-- Web3 Section -->
+    <section id="web3" class="flex flex-col items-center text-center">
+        <i class="fas fa-rocket text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Web3 Enthusiasm</h2>
+        <p class="text-lg mt-2 max-w-2xl">
+            Passionate about blockchain and decentralized technologies, I'm actively exploring Web3 development, including smart contracts and DApps, to shape the future of the internet.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="flex flex-col items-center text-center bg-gray-100">
+        <i class="fas fa-envelope text-6xl primary-color mb-4"></i>
+        <h2 class="text-3xl font-bold secondary-color">Contact Me</h2>
+        <p class="text-lg mt-2">Email: <a href="mailto:soremekunayomide2403@gmail.com" class="primary-color">soremekunayomide2403@gmail.com</a></p>
+        <p class="text-lg">GitHub: <a href="https://github.com/iamayomidesamuel" class="primary-color">github.com/iamayomidesamuel</a></p>
+        <p class="text-lg">LinkedIn: <a href="#" class="primary-color" id="linkedin">Add your LinkedIn URL here</a></p>
+        <div class="contact-form mt-6 max-w-md w-full">
+            <h3 class="text-xl font-semibold secondary-color mb-4">Send Me a Message</h3>
+            <div>
+                <input type="email" id="contact-email" placeholder="Your Email" required>
+                <textarea id="contact-message" rows="4" placeholder="Your Message" required></textarea>
+                <button onclick="submitContactForm()">Submit</button>
+            </div>
+            <p id="form-message" class="text-lg mt-2 hidden"></p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-link').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Contact form submission
+        function submitContactForm() {
+            const email = document.getElementById('contact-email').value;
+            const message = document.getElementById('contact-message').value;
+            const formMessage = document.getElementBy becaId('form-message');
+
+            if (email && message) {
+                formMessage.textContent = 'Thank you for your message! I will get back to you soon.';
+                formMessage.classList.remove('hidden', 'text-red-500');
+                formMessage.classList.add('text-green-500');
+                document.getElementById('contact-email').value = '';
+                document.getElementById('contact-message').value = '';
+            } else {
+                formMessage.textContent = 'Please fill out both fields.';
+                formMessage.classList.remove('hidden', 'text-green-500');
+                formMessage.classRomMessage.classList.add('text-red-500');
+            }
+        }
+    </script>
+</body>
+</html>
